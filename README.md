@@ -1,4 +1,4 @@
-# 👤 Portfólio Pessoal — Atividade MAPA (UniCesumar)
+# 📄 Portfólio Pessoal — Atividade MAPA (UniCesumar)
 
 Projeto desenvolvido como parte da atividade **MAPA** (Material de Avaliação Prática de Aprendizagem) da **UniCesumar**[cite: p13n-ltm]. O objetivo é construir um site de portfólio pessoal responsivo, apresentando minha trajetória, habilidades, projetos desenvolvidos e canais de contato.
 
@@ -7,7 +7,7 @@ Projeto desenvolvido como parte da atividade **MAPA** (Material de Avaliação P
 ## 🚀 Demonstração
 
 Você pode visualizar o projeto online através do link:
-🔗 [Acesse o Portfólio](#) *https://portifolio2026-phi.vercel.app/*
+🔗 [Acesse o Portfólio](#) (*https://portifolio2026-phi.vercel.app/*)
 
 ---
 
@@ -37,7 +37,7 @@ O site foi estruturado com foco em organização visual, boa experiência do usu
 
 ```text
 ├── index.html          # Página principal do portfólio
-├── styleS.css       # Folha de estilos principal
+├── styles.css       # Folha de estilos principal
 ├── Script.js       # Scripts de interatividade (opcional)
 ├── images/                # Imagens, ícones e capturas de tela
 └── README.md           # Documentação do repositório
