@@ -7,7 +7,7 @@ Projeto desenvolvido como parte da atividade **MAPA** (Material de Avaliação P
 ## 🚀 Demonstração
 
 Você pode visualizar o projeto online através do link:
-🔗 [Acesse o Portfólio](#) (*https://portifolio2026-phi.vercel.app/*)
+🔗 [Acesse o Portfólio](#) *(https://portifolio2026-phi.vercel.app/)*
 
 ---
 
