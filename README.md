@@ -38,6 +38,6 @@ O site foi estruturado com foco em organização visual, boa experiência do usu
 ```text
 ├── index.html          # Página principal do portfólio
 ├── styles.css       # Folha de estilos principal
-├── Script.js       # Scripts de interatividade (opcional)
+├── script.js       # Scripts de interatividade (opcional)
 ├── images/                # Imagens, ícones e capturas de tela
 └── README.md           # Documentação do repositório
